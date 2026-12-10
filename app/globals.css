@@ -158,6 +158,9 @@ img { display: block; max-width: 100%; }
 @media (max-width: 760px) {
   .shell { width: min(100% - 2rem, var(--content-width)); }
   .header-inner { min-height: 68px; }
+  .brand-mark { display: none; }
+  .brand-lockup { gap: 0; }
+  .brand-name { white-space: nowrap; }
   .menu-toggle { display: grid; }
   .primary-nav { position: absolute; top: calc(100% + 1px); right: 0; left: 0; display: none; align-items: stretch; padding: .5rem 1rem 1rem; border-bottom: 1px solid var(--line); background: var(--surface); }
   .primary-nav[data-open="true"] { display: grid; }
