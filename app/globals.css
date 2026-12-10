@@ -39,6 +39,15 @@ img { display: block; max-width: 100%; }
 .section-sm { padding-block: clamp(2.75rem, 5vw, 4.5rem); }
 .surface { background: var(--surface); }
 
+.pet-marquee { overflow: hidden; border-bottom: 1px solid var(--line); background: var(--surface); color: var(--foreground); }
+.pet-marquee-window { overflow: hidden; padding-block: .7rem; }
+.pet-marquee-track { display: flex; width: max-content; animation: pet-marquee-scroll 32s linear infinite; }
+.pet-marquee-group { display: flex; flex: 0 0 auto; align-items: center; gap: 1.6rem; padding-right: 1.6rem; }
+.pet-marquee-group span { color: var(--muted); font-size: .78rem; font-weight: 600; letter-spacing: .02em; white-space: nowrap; }
+.pet-marquee-group i { width: .38rem; height: .38rem; flex: 0 0 auto; border-radius: 50%; background: var(--brand); }
+.pet-marquee:hover .pet-marquee-track { animation-play-state: paused; }
+@keyframes pet-marquee-scroll { to { transform: translateX(-50%); } }
+
 .site-header { position: sticky; z-index: 20; top: 0; border-bottom: 1px solid var(--line); background: rgba(255,255,255,.94); backdrop-filter: blur(16px); }
 .header-inner { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
 .brand-lockup { display: flex; align-items: center; gap: .65rem; flex-shrink: 0; }
@@ -85,6 +94,10 @@ img { display: block; max-width: 100%; }
 .hero-actions .button-secondary:hover { border-color: var(--surface); background: var(--surface); color: var(--foreground); }
 .hero-photo { position: relative; min-height: 460px; overflow: hidden; border: 1px solid rgba(255,255,255,.34); border-radius: .7rem; background: var(--foreground); box-shadow: 14px 14px 0 rgba(36, 87, 255, .34); }
 .hero-photo img { width: 100%; height: 100%; min-height: 460px; object-fit: cover; }
+@media (prefers-reduced-motion: no-preference) {
+  .hero-photo img { animation: clinic-photo-drift 18s ease-in-out infinite alternate; }
+}
+@keyframes clinic-photo-drift { from { transform: scale(1); } to { transform: scale(1.045); } }
 .hero > .shell > div:last-child > .hero-caption { color: rgba(255,255,255,.62); }
 .hero .hero-copy .hero-caption { color: rgba(255,255,255,.72); }
 .hero .status-dot { background: var(--brand); }

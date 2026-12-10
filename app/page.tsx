@@ -18,6 +18,18 @@ const careOptions = [
 export default function HomePage() {
   return (
     <main id="main-content">
+      <div className="pet-marquee" aria-label="Layanan ASAP Pet Clinic">
+        <p className="sr-only">Layanan: konsultasi dokter, vaksinasi, diagnostik, operasi, dan rehabilitasi hewan.</p>
+        <div className="pet-marquee-window" aria-hidden="true">
+          <div className="pet-marquee-track">
+            {[0, 1].map((copy) => (
+              <span className="pet-marquee-group" key={copy}>
+                <span>Konsultasi dokter</span><i /><span>Vaksinasi</span><i /><span>Diagnostik</span><i /><span>Operasi</span><i /><span>Rehabilitasi hewan</span><i />
+              </span>
+            ))}
+          </div>
+        </div>
+      </div>
       <section className="hero">
         <div className="shell hero-grid">
           <div className="hero-copy">
