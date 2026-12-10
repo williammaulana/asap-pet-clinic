@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reservasi | ASAP Pet Clinic</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="site-header"></div>
+<main>
+<div class="wrap">
+<h2>Reservasi</h2>
+<p class="sub">Isi data di bawah. Setelah itu, pesan siap kirim akan terbuka di WhatsApp klinik. Datang paling lambat 1 jam sebelum klinik tutup.</p>
+<form onsubmit="return false">
+<div class="two">
+<label>Nama pemilik<input id="f-pemilik" autocomplete="name"></label>
+<label>Nomor HP<input id="f-hp" type="tel" autocomplete="tel"></label>
+</div>
+<div class="two">
+<label>Nama hewan<input id="f-hewan"></label>
+<label>Jenis hewan<select id="f-jenis"><option>Kucing</option><option>Anjing</option><option>Kelinci</option><option>Lainnya</option></select></label>
+</div>
+<label>Layanan<select id="f-layanan"><option>Pemeriksaan &amp; Konsultasi</option><option>Vaksinasi</option><option>Operasi</option><option>Grooming</option><option>Rawat Inap</option><option>Laboratorium</option><option>Rehabilitasi</option><option>Petpool</option><option>R. Treatment</option><option>X-ray</option><option>USG</option></select></label>
+<div class="two">
+<label>Tanggal<input id="f-tgl" type="date"></label>
+<label>Jam<input id="f-jam" type="time"></label>
+</div>
+<label>Catatan (boleh kosong)<textarea id="f-cat" rows="3"></textarea></label>
+<p class="err" id="err" role="alert"></p>
+<button type="button" class="btn" id="kirim">Kirim lewat WhatsApp</button>
+</form>
+</div>
+</main>
+<div id="site-footer"></div>
+<script src="js/script.js"></script>
+</body>
+</html>

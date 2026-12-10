@@ -1,0 +1,16 @@
+CARA PAKAI (Visual Studio Code)
+
+1. Ekstrak file ZIP, lalu di VS Code pilih File > Open Folder dan buka folder "asap-pet-clinic".
+2. Untuk melihat hasilnya: klik kanan index.html > "Open with Live Server"
+   (pasang dulu ekstensi "Live Server" di VS Code), atau klik dua kali index.html di File Explorer.
+3. Mencari bagian yang masih kosong: tekan Ctrl+Shift+F, ketik  isi nanti  (harga, testimoni).
+
+Ganti data penting:
+- Nomor WhatsApp reservasi  : js/script.js, baris paling atas (WA_NUMBER)
+- Menu di semua halaman     : js/script.js, bagian MENU
+- Warna                     : css/style.css, bagian paling atas (:root)
+- Foto dan logo             : simpan di folder images/, lalu pasang di index.html (lihat catatan di dalamnya)
+
+Struktur:
+index.html, layanan.html, jam-buka.html, reservasi.html, testimoni.html, kontak.html
+css/style.css   js/script.js   images/
